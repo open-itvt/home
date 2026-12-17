@@ -27,7 +27,7 @@
     <meta name="twitter:description" content="Nowoczesna platforma telewizji internetowej IPTV. Dostęp do kanałów TV na każdym urządzeniu.">
     
     <!-- Theme Color -->
-    <meta name="theme-color" content="#00d9ff">
+    <meta name="theme-color" content="#060812">
     <meta name="application-name" content="iTVT">
     
     <!-- PWA / iOS -->
@@ -76,10 +76,9 @@
     <script src="https://scripts.itvt.xyz/user/" async></script>
 </head>
 <body>
-    <!-- Preloader -->
     <div class="preloader" id="preloader">
         <div class="preloader-content">
-            <div class="rocket">🚀</div>
+            <svg class="ico rocket" aria-hidden="true"><use href="assets/icons.svg#rocket"></use></svg>
             <div class="preloader-title">iTVT</div>
             <div class="loading-bar">
                 <div class="loading-progress"></div>
@@ -88,42 +87,40 @@
         </div>
     </div>
 
-    <!-- Kosmiczne tło z animowanymi gwiazdami -->
-    <div class="stars-container">
+    <div class="stars-container" aria-hidden="true">
         <div class="stars"></div>
         <div class="stars2"></div>
     </div>
 
-    <!-- Sticky Navigation -->
-    <nav class="navbar" id="navbar">
+    <nav class="navbar" id="navbar" aria-label="Główna nawigacja">
         <div class="nav-container">
-            <div class="nav-logo">
-                <span class="logo-text">iTVT</span>
-            </div>
+            <a href="#hero" class="nav-logo" aria-label="iTVT - strona główna">
+                <img src="assets/logo-itvt.svg" alt="iTVT" width="81" height="34">
+            </a>
             <ul class="nav-menu" id="navMenu">
-                <li><a href="#channels" class="nav-link">Aplikacje</a></li>
-                <li><a href="#partnerships" class="nav-link">Współpraca</a></li>
-                <li><a href="#partners" class="nav-link">Partnerzy</a></li>
-                <li><a href="#team" class="nav-link">Zespół</a></li>
-                <li><a href="#support" class="nav-link">Wsparcie</a></li>
-                <li><a href="#social" class="nav-link">Social Media</a></li>
+                <li><a href="#apps" class="nav-link"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#dl"></use></svg>Aplikacje</a></li>
+                <li><a href="#partnerships" class="nav-link"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#users"></use></svg>Współpraca</a></li>
+                <li><a href="#partners" class="nav-link"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#star"></use></svg>Partnerzy</a></li>
+                <li><a href="#team" class="nav-link"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#user"></use></svg>Zespół</a></li>
+                <li><a href="#support" class="nav-link"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#heart"></use></svg>Wsparcie</a></li>
+                <li><a href="#social" class="nav-link"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#globe"></use></svg>Social Media</a></li>
             </ul>
-            <div class="nav-toggle" id="navToggle">
+            <button class="nav-toggle" id="navToggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navMenu">
                 <span></span>
                 <span></span>
                 <span></span>
-            </div>
+            </button>
         </div>
     </nav>
 
-    <!-- Hero Section -->
     <main>
     <section id="hero" class="section hero-section">
+        <div class="orbit" aria-hidden="true"></div>
+        <div class="orbit orbit-wide" aria-hidden="true"></div>
         <div class="container">
             <div class="hero-content">
-                <h1 class="hero-title">
-                    <span class="glitch" data-text="iTVT">iTVT</span>
-                </h1>
+                <span class="live-chip"><i class="dot"></i>Transmisja na żywo · 2 kanały</span>
+                <h1 class="hero-title">iTVT</h1>
                 <div class="hero-subtitle">
                     <span class="typing-text">Nasze Media Przyszłości</span>
                 </div>
@@ -134,22 +131,16 @@
                 <div class="hero-cta">
                     <a href="#metrics" class="btn btn-primary">
                         <span>Odkryj więcej</span>
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
+                        <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg>
                     </a>
                 </div>
             </div>
         </div>
-    <!-- Scroll indicator -->
-        <div class="scroll-indicator">
+        <div class="scroll-indicator" aria-hidden="true">
             <div class="mouse"></div>
         </div>
     </section>
 
-    
-    
-    <!-- SEO Content (hidden, for search engines) -->
     <div class="sr-only" aria-hidden="true">
         <h2>Telewizja Internetowa IPTV od iTVT — Nowoczesne Media Przyszłości</h2>
         <p>iTVT to nowoczesna platforma telewizji internetowej IPTV, która zapewnia dostęp do szerokiej gamy kanałów telewizyjnych online. Nasza usługa streamingowa umożliwia oglądanie ulubionych programów, filmów i transmisji na żywo na każdym urządzeniu — komputerze, smartfonie, tablecie czy telewizorze Smart TV. Oferujemy aplikacje na systemy Windows, Linux, macOS oraz Android, dzięki czemu nasi użytkownicy mogą cieszyć się nieprzerwanym dostępem do treści wideo w najwyższej jakości.</p>
@@ -159,32 +150,28 @@
         <p>iTVT Poland Group — czas na media przyszłości. Network TV, streaming online, kanały TV, vod, multimedia, rozrywka i informacje w jednym miejscu. Nasze media przyszłości to gwarancja jakości, niezawodności i nowoczesnego podejścia do telewizji internetowej. Odkryj z nami nowy wymiar oglądania.</p>
     </div>
 
-    
-    <!-- Live Metrics Section -->
     <section id="metrics" class="section metrics-section">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">📊 Live Metrics</span>
+                <span class="section-tag tone-green"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#chart"></use></svg>Live Metrics</span>
                 <h2 class="section-title">Statystyki platformy</h2>
-                <p class="section-description">
-                    Aktualne parametry naszej infrastruktury streamingowej
-                </p>
+                <p class="section-description">Aktualne parametry naszej infrastruktury streamingowej</p>
             </div>
 
-            <div class="metrics-grid">
-                <div class="metric-card">
+            <div class="grid grid-metrics">
+                <div class="card metric-card">
                     <div class="metric-value">2</div>
                     <div class="metric-label">Dostępne kanały</div>
                 </div>
-                <div class="metric-card">
+                <div class="card metric-card">
                     <div class="metric-value">98%</div>
                     <div class="metric-label">Uptime 30 dni</div>
                 </div>
-                <div class="metric-card">
+                <div class="card metric-card">
                     <div class="metric-value">—</div>
                     <div class="metric-label">SSAI Ads (wkrótce)</div>
                 </div>
-                <div class="metric-card">
+                <div class="card metric-card">
                     <div class="metric-value">1500h+</div>
                     <div class="metric-label">Broadcast Hours</div>
                 </div>
@@ -192,143 +179,160 @@
         </div>
     </section>
 
-<!-- iTVT Hub Section -->
-    
     <section id="channels" class="section channels-section">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">⭐ Featured</span>
+                <span class="section-tag tone-amber"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#star"></use></svg>Featured</span>
                 <h2 class="section-title">VOD i Kanały Na Żywo</h2>
-                <p class="section-description">
-                    Centralny punkt dostępu do wszystkich naszych kanałów i treści
-                </p>
+                <p class="section-description">Centralny punkt dostępu do wszystkich naszych kanałów i treści</p>
             </div>
 
-            <div class="ivod-showcase">
-                <div class="ivod-hero-card">
-                    <div class="ivod-icon">🚀</div>
-                    <h3 style="font-size:1.5rem;">iVOD</h3>
-                    <p>Zanurz się w naszych kanałach streamingowych — filmy, seriale i transmisje na żywo w jednym miejscu</p>
-
-                    <div class="ivod-badge-row">
-                        <div class="ivod-badge">📺 TV online</div>
-                        <div class="ivod-badge">🎬 VOD</div>
-                        <div class="ivod-badge">📱 Multi-device</div>
-                        <div class="ivod-badge">⚡ HD</div>
-                    </div>
-
-                    <a href="https://vod.itvt.xyz" class="btn btn-core">
-                        <span>Oglądaj teraz</span>
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-                            <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                    </a>
+            <div class="ivod-card">
+                <div class="ivod-head">
+                    <div class="icon-box tone-violet"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#rocket"></use></svg></div>
+                    <h3>iVOD</h3>
                 </div>
-                    
-                    
-                    
+                <div class="ivod-player" aria-hidden="true">
+                    <div class="scene"><i class="sun"></i><i class="hill"></i><i class="hill hill-back"></i></div>
+                    <span class="live-pill"><i class="dot"></i>LIVE</span>
+                    <div class="play-button"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#play"></use></svg></div>
+                    <span class="player-channel">iTVT Kanał 1</span>
+                    <div class="player-bar"><i></i></div>
+                </div>
+                <div class="ivod-body">
+                    <p>Zanurz się w naszych kanałach streamingowych — filmy, seriale i transmisje na żywo w jednym miejscu</p>
+                    <div class="badge-row">
+                        <span class="badge tone-amber"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#tv"></use></svg>TV online</span>
+                        <span class="badge tone-rose"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#clap"></use></svg>VOD</span>
+                        <span class="badge tone-green"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#phone"></use></svg>Multi-device</span>
+                        <span class="badge tone-orange"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#zap"></use></svg>HD</span>
+                    </div>
+                    <a href="https://vod.itvt.xyz" class="btn btn-primary">
+                        <span>Oglądaj teraz</span>
+                        <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg>
+                    </a>
                 </div>
             </div>
         </div>
     </section>
 
-
-    <!-- Hub Section -->
     <section id="core" class="section core-section">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">🪐 Platform</span>
+                <span class="section-tag tone-violet"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#globe"></use></svg>Platform</span>
                 <h2 class="section-title">iTVT</h2>
-                <p class="section-description">
-                    Twój portal do świata nowoczesnych mediów
-                </p>
+                <p class="section-description">Twój portal do świata nowoczesnych mediów</p>
             </div>
 
-            <div class="core-features">
-                <div class="feature-card">
-                    <div class="feature-icon">📺</div>
+            <div class="grid">
+                <article class="card tone-amber">
+                    <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#tv"></use></svg></div>
                     <h3>Multi-Channel Streaming</h3>
                     <p>Oglądaj wiele kanałów jednocześnie w jednym interfejsie. Pełna kontrola nad tym, co oglądasz</p>
-                </div>
-
-                <div class="feature-card">
-                    <div class="feature-icon">✨</div>
+                </article>
+                <article class="card tone-violet">
+                    <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#spark"></use></svg></div>
                     <h3>Łatwość w obsłudze</h3>
                     <p>Intuicyjny interfejs zaprojektowany z myślą o użytkowniku. Wszystko pod ręką, bez żadnych komplikacji</p>
-                </div>
-
-                <div class="feature-card">
-                    <div class="feature-icon">🔍</div>
+                </article>
+                <article class="card tone-green">
+                    <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#search"></use></svg></div>
                     <h3>Przejrzystość</h3>
                     <p>Czytelny układ i przejrzysta nawigacja. Znajdziesz to, czego szukasz w mgnieniu oka</p>
-                </div>
-
-                <div class="feature-card">
-                    <div class="feature-icon">📱</div>
+                </article>
+                <article class="card tone-rose">
+                    <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#phone"></use></svg></div>
                     <h3>Multi-Platform</h3>
                     <p>Dostęp z każdego urządzenia — web, mobile, Smart TV (aplikacja na Androida lub z iVOD)</p>
-                </div>
-
-                <div class="feature-card">
-                    <span class="feature-badge">W trakcie</span>
-                    <div class="feature-icon">⚡</div>
+                </article>
+                <article class="card tone-orange">
+                    <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#zap"></use></svg></div>
                     <h3>Instant Access</h3>
                     <p>Błyskawiczne przełączanie kanałów bez opóźnień. Technologia następnej generacji</p>
-                </div>
-
-                <div class="feature-card">
-                    <div class="feature-icon">💻</div>
+                    <span class="card-pill">W trakcie</span>
+                </article>
+                <article class="card tone-lime">
+                    <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#laptop"></use></svg></div>
                     <h3>Aplikacje Desktopowe</h3>
                     <p>Dostępne na Windows, Linux i macOS. Zainstaluj aplikację i ciesz się płynnym streamingiem bezpośrednio na swoim komputerze</p>
-                </div>
+                </article>
+            </div>
+            <div class="cta-box">
+                <h3>Gotowy na przyszłość mediów?</h3>
+                <a href="#apps" class="btn btn-primary"><span>Wypróbuj teraz</span></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="apps" class="section apps-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag tone-lime"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#dl"></use></svg>Download</span>
+                <h2 class="section-title">Aplikacje</h2>
+                <p class="section-description">Oglądaj na każdym urządzeniu</p>
             </div>
 
-            <div class="core-cta">
-                <h3>Gotowy na przyszłość mediów?</h3>
-                <a href="#channels" class="btn btn-secondary">
-                    <span>Wypróbuj teraz</span>
+            <div class="grid grid-apps">
+                <a class="card card-link tone-violet" href="https://vod.itvt.xyz/apps">
+                    <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#laptop"></use></svg></div>
+                    <h3>Windows</h3>
+                    <p>Instalator i wersja przenośna</p>
+                </a>
+                <a class="card card-link tone-amber" href="https://vod.itvt.xyz/apps">
+                    <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#term"></use></svg></div>
+                    <h3>Linux</h3>
+                    <p>Paczki .deb, .rpm i AppImage</p>
+                </a>
+                <a class="card card-link tone-lime" href="https://vod.itvt.xyz/apps">
+                    <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#laptop"></use></svg></div>
+                    <h3>macOS</h3>
+                    <p>Obrazy .dmg (Apple Silicon i Intel)</p>
+                </a>
+                <a class="card card-link tone-green" href="https://vod.itvt.xyz/apps">
+                    <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#phone"></use></svg></div>
+                    <h3>Android</h3>
+                    <p>Plik APK</p>
+                </a>
+                <a class="card card-link tone-orange" href="https://vod.itvt.xyz/apps">
+                    <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#tv"></use></svg></div>
+                    <h3>Android TV</h3>
+                    <p>Plik APK</p>
                 </a>
             </div>
         </div>
     </section>
 
-
-    <!-- About Section -->
     <section id="about" class="section about-section">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">📖 Więcej o nas</span>
+                <span class="section-tag tone-orange"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#book"></use></svg>Więcej o nas</span>
                 <h2 class="section-title">Więcej o iTVT</h2>
-                <p class="section-description">
-                    Dowiedz się więcej o naszych zasobach technicznych i medialnych
-                </p>
+                <p class="section-description">Dowiedz się więcej o naszych zasobach technicznych i medialnych</p>
             </div>
 
-            <div class="about-grid">
-                <div class="about-card">
-                    <div class="about-icon">📝</div>
+            <div class="grid grid-2">
+                <article class="card tone-orange">
+                    <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#file"></use></svg></div>
                     <h3>Blog techniczny &amp; materiały prasowe</h3>
                     <p>Zapoznaj się z naszym blogiem technicznym, gdzie dzielimy się wiedzą o IPTV, streamingu i nowych technologiach. Znajdziesz tam również materiały prasowe, informacje o aktualizacjach i szczegóły techniczne naszej platformy.</p>
-                    <a href="https://press.itvt.xyz" target="_blank" rel="noopener" class="about-link">
+                    <a href="https://press.itvt.xyz" target="_blank" rel="noopener" class="card-link-text">
                         <span>Odwiedź press.itvt.xyz</span>
-                        <span>→</span>
+                        <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg>
                     </a>
-                </div>
-
-                <div class="about-card">
-                    <div class="about-icon">📊</div>
+                </article>
+                <article class="card tone-green">
+                    <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#pulse"></use></svg></div>
                     <h3>Niezawodność naszych usług</h3>
                     <p>Cenimy sobie niezawodność i stabilność działania. Sprawdź aktualny status naszej platformy, czas dostępności serwerów oraz ewentualne planowane przerwy techniczne na stronie naszego statusu.</p>
-                    <a href="https://status.itvt.xyz" target="_blank" rel="noopener" class="about-link">
+                    <a href="https://status.itvt.xyz" target="_blank" rel="noopener" class="card-link-text">
                         <span>Sprawdź status.itvt.xyz</span>
-                        <span>→</span>
+                        <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg>
                     </a>
-                </div>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- Partnerships Section -->
     <section id="partnerships" class="section partnerships-section">
 
     <div class="sr-only" aria-hidden="true">
@@ -338,85 +342,44 @@
     </div>
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">🤝 Collaboration</span>
+                <span class="section-tag tone-rose"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#users"></use></svg>Collaboration</span>
                 <h2 class="section-title">Współpraca</h2>
-                <p class="section-description">
-                    Tworzymy wyjątkowe projekty dla naszych partnerów
-                </p>
+                <p class="section-description">Tworzymy wyjątkowe projekty dla naszych partnerów</p>
             </div>
 
-            <div class="partnerships-grid">
-                <div class="partnership-card">
-                    <div class="partnership-header">
-                        <div class="partnership-logo">🤝</div>
-                        <span class="partnership-status">Aktywny</span>
-                    </div>
+            <div class="grid">
+                <article class="card tone-rose">
+                    <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#users"></use></svg></div>
                     <h3>Nasi Partnerzy</h3>
                     <p>Zobacz poniżej listę naszych partnerów, z którymi tworzymy wyjątkowe projekty medialne.</p>
-                    <div class="partnership-stats">
-                        <div class="stat">
-                            <span class="stat-value">3+</span>
-                            <span class="stat-label">Partnerów</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-value">⭐</span>
-                            <span class="stat-label">Trusted</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="partnership-card">
-                    <div class="partnership-header">
-                        <div class="partnership-logo">🎬</div>
-                        <span class="partnership-status">Aktywny</span>
-                    </div>
+                    <span class="card-pill status">Aktywny</span>
+                    <div class="stat-row"><div><b>3+</b><span>Partnerów</span></div><div><b><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#star"></use></svg></b><span>Trusted</span></div></div>
+                </article>
+                <article class="card tone-amber">
+                    <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#clap"></use></svg></div>
                     <h3>Produkcje Medialne</h3>
                     <p>Prowadzimy realizacje eventów/transmisji online</p>
-                    <div class="partnership-stats">
-                        <div class="stat">
-                            <span class="stat-value">10+</span>
-                            <span class="stat-label">Projektów</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-value">wiele</span>
-                            <span class="stat-label">Widzów</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="partnership-card">
-                    <div class="partnership-header">
-                        <div class="partnership-logo">🎪</div>
-                        <span class="partnership-status coming-soon">Wkrótce</span>
-                    </div>
+                    <span class="card-pill status">Aktywny</span>
+                    <div class="stat-row"><div><b>10+</b><span>Projektów</span></div><div><b>wiele</b><span>Widzów</span></div></div>
+                </article>
+                <article class="card tone-violet">
+                    <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#spark"></use></svg></div>
                     <h3>Wkrótce</h3>
                     <p>Już wkrótce nowe, ekscytujące projekty. Śledź nasze social media, aby być na bieżąco!</p>
-                    <div class="partnership-stats">
-                        <div class="stat">
-                            <span class="stat-value">Soon</span>
-                            <span class="stat-label">Launch</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-value">🚀</span>
-                            <span class="stat-label">Coming</span>
-                        </div>
-                    </div>
-                </div>
+                    <span class="card-pill status is-soon">Wkrótce</span>
+                    <div class="stat-row"><div><b>Soon</b><span>Launch</span></div><div><b><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#rocket"></use></svg></b><span>Coming</span></div></div>
+                </article>
             </div>
-
-            <div class="partnership-cta">
-                <div class="cta-content">
+            <div class="cta-box">
+                <div>
                     <h3>Masz pomysł na projekt?</h3>
                     <p>Skontaktuj się z nami i stwórzmy razem coś wyjątkowego</p>
                 </div>
-                <a href="#discord" class="btn btn-primary">
-                    <span>Skontaktuj się</span>
-                </a>
+                <a href="#discord" class="btn btn-primary"><span>Skontaktuj się</span></a>
             </div>
         </div>
     </section>
 
-    <!-- Partners Section -->
     <section id="partners" class="section partners-section">
 
     <div class="sr-only" aria-hidden="true">
@@ -427,99 +390,68 @@
     </div>
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">⭐ Partners</span>
+                <span class="section-tag tone-amber"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#star"></use></svg>Partners</span>
                 <h2 class="section-title">Partnerzy</h2>
-                <p class="section-description">
-                    Zaufali nam i razem tworzymy z nimi wyjątkowe projekty
-                </p>
+                <p class="section-description">Zaufali nam i razem tworzymy z nimi wyjątkowe projekty</p>
             </div>
 
-            <div class="partners-grid">
-                <a href="https://youtube.com/@klubuntu" target="_blank" rel="noopener" class="partner-link">
-                    <div class="partner-card">
-                        <div class="partner-logo">💻</div>
-                        <h3>Klubuntu</h3>
-                        <p>20 letni Chłopak, którego kręci mocno tworzenie wszystkiego od zera</p>
-                    </div>
+            <div class="grid">
+                <a class="card card-link tone-green" href="https://youtube.com/@klubuntu" target="_blank" rel="noopener">
+                    <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#laptop"></use></svg></div>
+                    <h3>Klubuntu</h3>
+                    <p>20 letni Chłopak, którego kręci mocno tworzenie wszystkiego od zera</p>
+                    <span class="card-handle">YouTube @klubuntu</span>
                 </a>
-
-                <a href="https://www.youtube.com/@reqqelen" target="_blank" rel="noopener" class="partner-link">
-                    <div class="partner-card">
-                        <div class="partner-logo">🎯</div>
-                        <h3>Reqqel</h3>
-                        <p>Młody początkujący twórca, ma potencjał by zostać raperem</p>
-                    </div>
+                <a class="card card-link tone-rose" href="https://youtube.com/@reqqelen" target="_blank" rel="noopener">
+                    <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#target"></use></svg></div>
+                    <h3>Reqqel</h3>
+                    <p>Młody początkujący twórca, ma potencjał by zostać raperem</p>
+                    <span class="card-handle">YouTube @reqqelen</span>
                 </a>
-
-                <a href="https://www.youtube.com/@Oliwiedsn" target="_blank" rel="noopener" class="partner-link">
-                    <div class="partner-card">
-                        <div class="partner-logo">🌟</div>
-                        <h3>Oliwierdsn / HeXn</h3>
-                        <p>Wszechstronny twórca łączący świat gier, vlogów i treści rozrywkowych w autorskim stylu</p>
-                    </div>
+                <a class="card card-link tone-amber" href="https://youtube.com/@oliwiedsn" target="_blank" rel="noopener">
+                    <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#award"></use></svg></div>
+                    <h3>Oliwierdsn / HeXn</h3>
+                    <p>Wszechstronny twórca łączący świat gier, vlogów i treści rozrywkowych w autorskim stylu</p>
+                    <span class="card-handle">YouTube @oliwiedsn</span>
                 </a>
             </div>
-
-            <div class="partners-cta">
-                <h3>Chcesz zostać naszym partnerem?</h3>
-                <p>Skontaktuj się z nami, aby omówić możliwości współpracy</p>
-                <a href="#discord" class="btn btn-primary">
-                    <span>Skontaktuj się (wkrótce)</span>
-                </a>
+            <div class="cta-box">
+                <div>
+                    <h3>Chcesz zostać naszym partnerem?</h3>
+                    <p>Skontaktuj się z nami, aby omówić możliwości współpracy</p>
+                </div>
+                <a href="#discord" class="btn btn-primary"><span>Skontaktuj się (wkrótce)</span></a>
             </div>
         </div>
     </section>
 
-    <!-- Team Section -->
     <section id="team" class="section team-section">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">👨‍🚀 Crew</span>
+                <span class="section-tag tone-violet"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#user"></use></svg>Crew</span>
                 <h2 class="section-title">Zespół iTVT</h2>
-                <p class="section-description">
-                    Poznaj ludzi tworzących nasz zespół
-                </p>
+                <p class="section-description">Poznaj ludzi tworzących nasz zespół</p>
             </div>
 
-            <div class="team-grid">
-                <div class="team-card">
-                    <div class="team-avatar">
-                        <div class="avatar-placeholder">
-                            <span>👨‍💻</span>
-                        </div>
-                        <div class="avatar-glow"></div>
-                    </div>
+            <div class="grid grid-2">
+                <article class="card team-card tone-violet">
+                    <div class="team-avatar"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#user"></use></svg></div>
                     <h3>Kamil (Klubuntu)</h3>
                     <span class="team-role">Founder &amp; CEO</span>
                     <p>Programista i projektant. Tworzy koncepcje i kieruje rozwojem projektu iTVT od samego początku</p>
-                    <div class="team-social">
-                        <a href="#" class="social-icon">💼</a>
-                        <a href="#" class="social-icon">🐦</a>
-                        <a href="#" class="social-icon">📧</a>
-                    </div>
-                </div>
-
-                <div class="team-card">
-                    <div class="team-avatar">
-                        <div class="avatar-placeholder">
-                            <span>👨‍💻</span>
-                        </div>
-                        <div class="avatar-glow"></div>
-                    </div>
+                    <div class="team-social"><a href="#" class="social-icon" aria-label="Profil zawodowy"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#briefcase"></use></svg></a><a href="#" class="social-icon" aria-label="Social media"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#share"></use></svg></a><a href="#" class="social-icon" aria-label="E-mail"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#mail"></use></svg></a></div>
+                </article>
+                <article class="card team-card tone-rose">
+                    <div class="team-avatar"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#user"></use></svg></div>
                     <h3>Antoni (Reqqel)</h3>
                     <span class="team-role">Media Developer &amp; CEO</span>
                     <p>Odpowiada za aspekty wizualne projektu. Drugi z współzałożycieli iTVT</p>
-                    <div class="team-social">
-                        <a href="#" class="social-icon">💼</a>
-                        <a href="#" class="social-icon">🐦</a>
-                        <a href="#" class="social-icon">📧</a>
-                    </div>
-                </div>
+                    <div class="team-social"><a href="#" class="social-icon" aria-label="Profil zawodowy"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#briefcase"></use></svg></a><a href="#" class="social-icon" aria-label="Social media"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#share"></use></svg></a><a href="#" class="social-icon" aria-label="E-mail"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#mail"></use></svg></a></div>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- Support Section -->
     <section id="support" class="section support-section">
 
     <div class="sr-only" aria-hidden="true">
@@ -529,193 +461,128 @@
     </div>
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">❤️ Wsparcie</span>
+                <span class="section-tag tone-rose"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#heart"></use></svg>Wsparcie</span>
                 <h2 class="section-title">Wesprzyj nas</h2>
-                <p class="section-description">
-                    Zbieramy na dalszy rozwój naszego projektu (własnej TV)
-                </p>
+                <p class="section-description">Zbieramy na dalszy rozwój naszego projektu (własnej TV)</p>
             </div>
 
-            <div class="support-main">
-                <div class="support-card">
-                    <div class="support-icon">
-                        <svg width="120" height="120" viewBox="0 0 120 120" fill="none">
-                            <path d="M60 95C60 95 30 75 25 55C20 35 40 20 60 35C80 20 100 35 95 55C90 75 60 95 60 95Z" fill="currentColor" opacity="0.15"/>
-                            <path d="M60 85C60 85 35 68 31 52C27 36 44 24 60 36C76 24 93 36 89 52C85 68 60 85 60 85Z" stroke="currentColor" stroke-width="2.5" fill="none"/>
-                            <path d="M60 65C60 65 50 55 45 48C40 41 48 32 55 39L60 45L65 39C72 32 80 41 75 48C70 55 60 65 60 65Z" fill="currentColor" opacity="0.6"/>
-                        </svg>
-                    </div>
-                    <h3>Twój wkład ma znaczenie</h3>
-                    <p class="support-description">
-                        Każda złotówka przybliża nas do realizacji marzenia o stworzeniu własnej, niezależnej telewizji. 
-                        Dzięki Twojemu wsparciu możemy rozwinąć platformę, dodać nowe funkcje i tworzyć dla was lepsze treści
-                    </p>
-
-                    <div class="support-features">
-                        <div class="support-feature">
-                            <span class="feature-icon">📺</span>
+            <div class="panel tone-rose">
+                <div class="icon-box icon-box-lg"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#heart"></use></svg></div>
+                <h3>Twój wkład ma znaczenie</h3>
+                <p class="panel-description">
+                    Każda złotówka przybliża nas do realizacji marzenia o stworzeniu własnej, niezależnej telewizji.
+                    Dzięki Twojemu wsparciu możemy rozwinąć platformę, dodać nowe funkcje i tworzyć dla was lepsze treści
+                </p>
+                <div class="feature-list">
+                        <div class="feature">
+                            <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#tv"></use></svg></div>
                             <div>
                                 <h4>Rozwój platformy</h4>
                                 <p>Nowe funkcje i lepsze doświadczenie</p>
                             </div>
                         </div>
-                        <div class="support-feature">
-                            <span class="feature-icon">🎥</span>
+                        <div class="feature">
+                            <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#clap"></use></svg></div>
                             <div>
                                 <h4>Więcej treści</h4>
                                 <p>Nowe kanały i programy</p>
                             </div>
                         </div>
-                        <div class="support-feature">
-                            <span class="feature-icon">🚀</span>
+                        <div class="feature">
+                            <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#spark"></use></svg></div>
                             <div>
                                 <h4>Zmiany</h4>
                                 <p>Inwestujemy w nowoczesne technologie</p>
                             </div>
                         </div>
-                        <div class="support-feature">
-                            <span class="feature-icon">🌟</span>
+                        <div class="feature">
+                            <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#zap"></use></svg></div>
                             <div>
                                 <h4>Niezależność</h4>
                                 <p>Własna telewizja, wolna od ograniczeń</p>
                             </div>
                         </div>
-                    </div>
-
-                    <a href="https://suppi.pl/itvt" target="_blank" rel="noopener" class="btn btn-primary btn-large support-btn">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" style="margin-right: 0.5rem;">
-                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/>
-                            <path d="M12 6V8M12 16V18M9 10C9 8.5 10 8 11 8H13C14 8 15 8.5 15 10C15 11.5 14 12 13 12H11C10 12 9 12.5 9 14C9 15.5 10 16 11 16H13C14 16 15 15.5 15 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                        </svg>
-                        <span>Pomóż w rozwoju</span>
-                    </a>
-
-                    <p class="support-thanks">
-                        <strong>Dziękujemy za każde wsparcie!</strong> 🙏
-                    </p>
                 </div>
+                <a href="https://suppi.pl/itvt" target="_blank" rel="noopener" class="btn btn-primary">
+                    <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#heart"></use></svg>
+                    <span>Pomóż w rozwoju</span>
+                </a>
+                <p class="panel-thanks"><strong>Dziękujemy za każde wsparcie!</strong></p>
             </div>
         </div>
     </section>
 
-    <!-- Social Media Section -->
     <section id="social" class="section social-section">
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">🌐 Connect</span>
+                <span class="section-tag tone-green"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#globe"></use></svg>Connect</span>
                 <h2 class="section-title">Social Media</h2>
-                <p class="section-description">
-                    Bądź na bieżąco z naszymi projektami
-                </p>
+                <p class="section-description">Bądź na bieżąco z naszymi projektami</p>
             </div>
 
-            <!-- Oficjalne projekty iTVT -->
             <div class="social-category">
-                <h3 class="category-title">
-                    <span class="category-icon">⭐</span>
-                    Oficjalne projekty iTVT
-                </h3>
-                <div class="social-grid">
-                    <a href="https://youtube.com/@itvt_pl" target="_blank" rel="noopener" class="social-card youtube">
-                        <div class="social-icon-large">
-                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-                                <path d="M24 12C24 12 13.2 12 9.6 12.6C8.4 12.9 7.2 13.8 6.9 15C6.3 18.6 6 22.2 6.3 26.1C6.6 27.3 7.5 28.5 8.7 28.8C12.3 29.4 24 29.7 24 29.7C24 29.7 35.7 29.7 39.3 29.1C40.5 28.8 41.7 27.9 42 26.7C42.6 23.1 42.9 19.5 42.6 15.6C42.3 14.4 41.4 13.2 40.2 12.9C36.6 12.3 24 12 24 12Z" fill="currentColor" opacity="0.3"/>
-                                <path d="M20 18L30 24L20 30V18Z" fill="currentColor"/>
-                            </svg>
-                        </div>
+                <h3 class="category-title"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#star"></use></svg>Oficjalne projekty iTVT</h3>
+                <div class="grid">
+                    <a href="https://youtube.com/@itvt_pl" target="_blank" rel="noopener" class="card card-link social-card tone-rose">
+                        <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#yt"></use></svg></div>
                         <div class="social-info">
                             <h4>YouTube</h4>
                             <p>@itvt_pl</p>
                             <span class="social-meta">Videos, streams &amp; content</span>
                         </div>
-                        <div class="social-arrow">→</div>
+                        <svg class="ico social-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg>
                     </a>
-
-                    <a href="https://instagram.com/itvt_poland" target="_blank" rel="noopener" class="social-card instagram">
-                        <div class="social-icon-large">
-                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-                                <rect x="8" y="8" width="32" height="32" rx="8" fill="currentColor" opacity="0.3"/>
-                                <circle cx="24" cy="24" r="8" stroke="currentColor" stroke-width="2" fill="none"/>
-                                <circle cx="34" cy="14" r="2" fill="currentColor"/>
-                            </svg>
-                        </div>
+                    <a href="https://instagram.com/itvt_poland" target="_blank" rel="noopener" class="card card-link social-card tone-violet">
+                        <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#ig"></use></svg></div>
                         <div class="social-info">
                             <h4>Instagram</h4>
                             <p>@itvt_poland</p>
                             <span class="social-meta">Photos, stories &amp; updates</span>
                         </div>
-                        <div class="social-arrow">→</div>
+                        <svg class="ico social-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg>
                     </a>
-
-                    <a href="https://tiktok.com/@itvt_poland" target="_blank" rel="noopener" class="social-card tiktok">
-                        <div class="social-icon-large">
-                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-                                <path d="M32 10C32 10 31 14 36 16C36 16 36 20 32 20V28C32 32 28 36 24 36C20 36 16 32 16 28C16 24 20 20 24 20V24C22 24 20 26 20 28C20 30 22 32 24 32C26 32 28 30 28 28V10H32Z" fill="currentColor" opacity="0.3"/>
-                                <path d="M28 10V28C28 30 26 32 24 32C22 32 20 30 20 28C20 26 22 24 24 24V20C20 20 16 24 16 28C16 32 20 36 24 36C28 36 32 32 32 28V20C36 20 36 16 36 16C31 14 32 10 32 10H28Z" fill="currentColor"/>
-                            </svg>
-                        </div>
+                    <a href="https://tiktok.com/@itvt_poland" target="_blank" rel="noopener" class="card card-link social-card tone-green">
+                        <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#tt"></use></svg></div>
                         <div class="social-info">
                             <h4>TikTok</h4>
                             <p>@itvt_poland</p>
                             <span class="social-meta">Short videos &amp; trends</span>
                         </div>
-                        <div class="social-arrow">→</div>
+                        <svg class="ico social-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg>
                     </a>
                 </div>
             </div>
-
-            <!-- Realizacje dla partnerów -->
             <div class="social-category">
-                <h3 class="category-title">
-                    <span class="category-icon">🎬</span>
-                    Realizacje dla naszych partnerów
-                </h3>
-                <div class="social-grid">
-                    <a href="https://instagram.com/itvt_studio" target="_blank" rel="noopener" class="social-card instagram-studio">
-                        <div class="social-icon-large">
-                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-                                <rect x="8" y="8" width="32" height="32" rx="8" fill="currentColor" opacity="0.3"/>
-                                <circle cx="24" cy="24" r="8" stroke="currentColor" stroke-width="2" fill="none"/>
-                                <circle cx="34" cy="14" r="2" fill="currentColor"/>
-                                <path d="M18 30L30 18" stroke="currentColor" stroke-width="2"/>
-                            </svg>
-                        </div>
+                <h3 class="category-title"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#clap"></use></svg>Realizacje dla naszych partnerów</h3>
+                <div class="grid">
+                    <a href="https://instagram.com/itvt_studio" target="_blank" rel="noopener" class="card card-link social-card tone-orange">
+                        <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#ig"></use></svg></div>
                         <div class="social-info">
                             <h4>iTVT Studio</h4>
                             <p>@itvt_studio</p>
                             <span class="social-meta">Partner projects &amp; productions</span>
                         </div>
-                        <div class="social-arrow">→</div>
+                        <svg class="ico social-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg>
                     </a>
                 </div>
             </div>
-
-            <!-- Open Source -->
             <div class="social-category">
-                <h3 class="category-title">
-                    <span class="category-icon">💻</span>
-                    Lubimy tworzyć projekty Open Source
-                </h3>
-                <div class="social-grid">
-                    <a href="https://github.com/open-itvt" target="_blank" rel="noopener" class="social-card github">
-                        <div class="social-icon-large">
-                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
-                                <path d="M24 6C13.5 6 5 14.5 5 25C5 33.4 10.4 40.4 18 42.8C19 43 19.4 42.4 19.4 41.9V38.5C14 39.7 12.8 36 12.8 36C11.9 33.9 10.6 33.3 10.6 33.3C8.8 32.1 10.7 32.1 10.7 32.1C12.7 32.2 13.8 34.1 13.8 34.1C15.6 37.1 18.5 36.2 19.5 35.7C19.7 34.4 20.2 33.5 20.8 33C16.7 32.5 12.4 30.8 12.4 23.9C12.4 22 13 20.4 13.8 19.2C13.6 18.7 13 16.7 14 14C14 14 15.7 13.5 19.4 15.9C21 15.5 22.5 15.3 24 15.3C25.5 15.3 27 15.5 28.6 15.9C32.3 13.5 34 14 34 14C35 16.7 34.4 18.7 34.2 19.2C35 20.4 35.6 22 35.6 23.9C35.6 30.8 31.3 32.5 27.2 33C27.9 33.6 28.6 34.8 28.6 36.6V41.9C28.6 42.4 29 43 30 42.8C37.6 40.4 43 33.4 43 25C43 14.5 34.5 6 24 6Z" fill="currentColor"/>
-                            </svg>
-                        </div>
+                <h3 class="category-title"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#code"></use></svg>Lubimy tworzyć projekty Open Source</h3>
+                <div class="grid">
+                    <a href="https://github.com/open-itvt" target="_blank" rel="noopener" class="card card-link social-card tone-lime">
+                        <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#code"></use></svg></div>
                         <div class="social-info">
                             <h4>GitHub</h4>
                             <p>@open-itvt</p>
                             <span class="social-meta">Open source projects &amp; code</span>
                         </div>
-                        <div class="social-arrow">→</div>
+                        <svg class="ico social-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow"></use></svg>
                     </a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Discord Section -->
     <section id="discord" class="section discord-section">
 
     <div class="sr-only" aria-hidden="true">
@@ -725,68 +592,56 @@
     </div>
         <div class="container">
             <div class="section-header">
-                <span class="section-tag">💬 Community</span>
+                <span class="section-tag tone-violet"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#msg"></use></svg>Community</span>
                 <h2 class="section-title">Dołącz do naszej społeczności</h2>
-                <p class="section-description">
-                    Nasza społeczność Discord to miejsce, gdzie możesz pozostać na bieżąco
-                </p>
+                <p class="section-description">Nasza społeczność Discord to miejsce, gdzie możesz pozostać na bieżąco</p>
             </div>
 
-            <div class="discord-main">
-                <div class="discord-card">
-                    <div class="discord-icon">
-                        <svg width="120" height="120" viewBox="0 0 120 120" fill="none">
-                            <path d="M90 30C85 28 80 26 75 25C74.5 26 73.8 27.5 73.3 28.5C68 27.7 62.8 27.7 57.7 28.5C57.2 27.5 56.5 26 56 25C51 26 46 28 41 30C32 42 30 54 31 66C37 70 43 73 49 75C50.5 73 51.8 71 53 69C51 68.3 49.2 67.5 47.5 66.5C48 66.2 48.5 65.8 49 65.5C58 69.5 68 69.5 77 65.5C77.5 65.8 78 66.2 78.5 66.5C76.8 67.5 75 68.3 73 69C74.2 71 75.5 73 77 75C83 73 89 70 95 66C96.2 52 93 40 90 30ZM51 59C48.2 59 46 56.5 46 53.5C46 50.5 48.2 48 51 48C53.8 48 56 50.5 56 53.5C56 56.5 53.8 59 51 59ZM75 59C72.2 59 70 56.5 70 53.5C70 50.5 72.2 48 75 48C77.8 48 80 50.5 80 53.5C80 56.5 77.8 59 75 59Z" fill="currentColor"/>
-                        </svg>
-                    </div>
+            <div class="panel panel-split tone-violet">
+                <div>
+                    <div class="icon-box icon-box-lg"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#msg"></use></svg></div>
                     <h3>Serwer Discord</h3>
-                    <p class="discord-description">Dołącz do naszej społeczności na Discordzie, aby być na bieżąco z najnowszymi aktualizacjami, eventami i projektami dla iTVT</p>
-                    
-                    <div class="discord-features">
-                        <div class="discord-feature">
-                            <span class="feature-icon">📢</span>
+                    <p class="panel-description">Dołącz do naszej społeczności na Discordzie, aby być na bieżąco z najnowszymi aktualizacjami, eventami i projektami dla iTVT</p>
+                    <a href="https://discord.gg/QptUUsXQCf" class="btn btn-primary" target="_blank" rel="noopener">
+                        <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#discord"></use></svg>
+                        <span>Dołącz do Nas</span>
+                    </a>
+                </div>
+                <div class="feature-list">
+                        <div class="feature">
+                            <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#mega"></use></svg></div>
                             <div>
                                 <h4>Ogłoszenia</h4>
                                 <p>Informacje o nowych kanałach i aktualizacjach</p>
                             </div>
                         </div>
-                        <div class="discord-feature">
-                            <span class="feature-icon">👥</span>
+                        <div class="feature">
+                            <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#help"></use></svg></div>
                             <div>
                                 <h4>Wsparcie</h4>
                                 <p>Pomoc techniczna oraz rozwiązywanie problemów</p>
                             </div>
                         </div>
-                        <div class="discord-feature">
-                            <span class="feature-icon">🎉</span>
+                        <div class="feature">
+                            <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#spark"></use></svg></div>
                             <div>
                                 <h4>Eventy</h4>
                                 <p>Specjalne wydarzenia i niespodzianki</p>
                             </div>
                         </div>
-                        <div class="discord-feature">
-                            <span class="feature-icon">💬</span>
+                        <div class="feature">
+                            <div class="icon-box"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#msg"></use></svg></div>
                             <div>
                                 <h4>Dyskusje</h4>
                                 <p>Rozmawiaj z innymi użytkownikami</p>
                             </div>
                         </div>
-                    </div>
-
-                    <a href="https://discord.gg/QptUUsXQCf" class="btn btn-primary btn-large" target="_blank" rel="noopener">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" style="margin-right: 0.5rem;">
-                            <path d="M18 6C16.5 5.5 15 5 13.5 4.8C13.3 5.2 13.1 5.7 13 6C11.4 5.8 9.8 5.8 8.2 6C8.1 5.7 7.9 5.2 7.7 4.8C6.2 5 4.7 5.5 3.2 6C0.5 10 -0.2 14 0.2 18C2 19.5 3.8 20.5 5.5 21.2C6 20.5 6.4 19.8 6.7 19C6.1 18.8 5.5 18.5 5 18.2C5.1 18.1 5.2 18 5.3 17.9C8.6 19.5 12.4 19.5 15.7 17.9C15.8 18 15.9 18.1 16 18.2C15.5 18.5 14.9 18.8 14.3 19C14.6 19.8 15 20.5 15.5 21.2C17.2 20.5 19 19.5 20.8 18C21.3 13.5 20 9.5 18 6ZM8 15.5C7 15.5 6.2 14.6 6.2 13.5C6.2 12.4 7 11.5 8 11.5C9 11.5 9.8 12.4 9.8 13.5C9.8 14.6 9 15.5 8 15.5ZM16 15.5C15 15.5 14.2 14.6 14.2 13.5C14.2 12.4 15 11.5 16 11.5C17 11.5 17.8 12.4 17.8 13.5C17.8 14.6 17 15.5 16 15.5Z" fill="currentColor"/>
-                        </svg>
-                        <span>Dołącz do Nas</span>
-                    </a>
                 </div>
             </div>
         </div>
     </section>
-
     </main>
 
-    <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
@@ -795,7 +650,7 @@
                     <p>Czas na Media Przyszłości</p>
                 </div>
                 <div class="footer-links">
-                    <a href="#channels">Aplikacje</a>
+                    <a href="#apps">Aplikacje</a>
                     <a href="#channels">Hub</a>
                     <a href="#partnerships">Współpraca</a>
                     <a href="#partners">Partnerzy</a>
@@ -805,30 +660,32 @@
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 iTVT Poland Group | All rights reserved</p>
-                <p>Made with 💜 for the future of media</p>
+                <p>Made with <svg class="ico heart" aria-hidden="true"><use href="assets/icons.svg#heart"></use></svg> for the future of media</p>
             </div>
         </div>
     </footer>
 
-    <!-- Back to top button -->
-    <button class="back-to-top" id="backToTop" aria-label="Back to top">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-            <path d="M12 19V5M12 5L5 12M12 5L19 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-    </button>
+    <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#up"></use></svg></button>
 
-    <!-- Modal -->
     <div class="modal-overlay" id="teamModal">
         <div class="modal-box">
-            <strong>🔧 Funkcja dostępna wkrótce</strong>
+            <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#wrench"></use></svg>
+            <strong>Funkcja dostępna wkrótce</strong>
             <p>Pracujemy nad tą funkcją. Bądź na bieżąco na naszych social mediach!</p>
         </div>
     </div>
 
-    <!-- Info Banner -->
-    <div class="info-banner" id="infoBanner" role="alert">
-        <p><strong>Informacja:</strong> Strona zbiera adres IP oraz informacje o agencie użytkownika (przeglądarce) do celów statystycznych. Niektóre funkcje mogą nie działać w zależności od przeglądarki i ustawień.</p>
-        <button class="info-banner-close" id="infoBannerClose" aria-label="Zamknij">✕</button>
+    <div class="info-banner" id="infoBanner" role="dialog" aria-label="Informacja o prywatności">
+        <div class="icon-box tone-violet"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#shield"></use></svg></div>
+        <div class="info-banner-text">
+            <h4>Prywatność i statystyki</h4>
+            <p>Strona zbiera adres IP oraz informacje o agencie użytkownika (przeglądarce) do celów statystycznych. Niektóre funkcje mogą nie działać w zależności od przeglądarki i ustawień.</p>
+            <div class="info-banner-actions">
+                <button class="btn btn-sm btn-primary" id="infoBannerAccept" type="button">Rozumiem</button>
+                <a href="#support" class="btn btn-sm btn-ghost">Szczegóły</a>
+            </div>
+        </div>
+        <button class="info-banner-close" id="infoBannerClose" type="button" aria-label="Zamknij"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#x"></use></svg></button>
     </div>
 
     <script src="min/app.min.js"></script>

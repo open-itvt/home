@@ -54,7 +54,7 @@ Obecni partnerzy:
 ### Team
 - Kamil (Klubuntu) — Founder & CEO
 - Antoni (Reqqel) — Media Developer & Co-Founder
-- Social icons (💼 🐦 📧) show a "Funkcja dostępna wkrótce" modal
+- Social icons in the team cards show a "Funkcja dostępna wkrótce" modal
 
 ### Support
 - Wsparcie przez: https://suppi.pl/itvt
@@ -86,7 +86,7 @@ Obecni partnerzy:
 - Responsive web platform (mobile-first)
 - Animated UI / cosmic theme with stars background
 - GPU-accelerated animations (transform, opacity)
-- content-visibility: auto for off-screen sections
+- infinite animations paused outside the viewport
 - requestAnimationFrame for JS animations
 - Passive event listeners for scroll/touch
 - IntersectionObserver for lazy reveal
@@ -95,7 +95,7 @@ Obecni partnerzy:
 - Fixed navbar with scroll hide
 - Mobile hamburger menu
 - Scroll spy with nearest-section tracking; first link stays active at the top
-- Nav: Aplikacje (#channels) replaces Start (#hero); Discord removed
+- Nav: Aplikacje (#apps), Współpraca, Partnerzy, Zespół, Wsparcie, Social Media (ikony SVG)
 - Smooth anchor scroll with navbar offset
 - Polish hash alias routing (e.g. #partnerzy → #partners)
 

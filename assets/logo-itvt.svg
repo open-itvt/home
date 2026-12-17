@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-50 -50 757 317" role="img" aria-label="iTVT">
+  <defs>
+    <filter id="glow" x="-15%" y="-40%" width="130%" height="180%">
+      <feDropShadow dx="0" dy="0" stdDeviation="11" flood-color="#b9c0de" flood-opacity=".55"/>
+    </filter>
+  </defs>
+  <g fill="#fff" filter="url(#glow)">
+    <circle cx="22" cy="14" r="27"/>
+    <rect x="0" y="60" width="45" height="157"/>
+    <path d="M65 0H245V44H183V217H121V44H65Z"/>
+    <path d="M250 0H318L359 138L400 0H468L391 217H327Z"/>
+    <path d="M475 0H657V44H603V217H541V44H475Z"/>
+  </g>
+</svg>
