@@ -142,6 +142,25 @@
     });
   })();
 
+  // --- iVOD live thumbnail ---
+  (function liveThumbnail() {
+    const img = qs('#playerThumb');
+    if (!img) return;
+    const show = () => img.classList.add('loaded');
+    const refresh = async () => {
+      try {
+        const res = await fetch('https://api.itvt.xyz/api/vod');
+        const { items } = await res.json();
+        const latest = items.find((item) => item.thumbnail);
+        if (latest) img.src = 'https://vod.itvt.xyz' + latest.thumbnail;
+      } catch (e) { /* the static thumbnail stays */ }
+    };
+
+    img.addEventListener('load', show);
+    if (img.complete && img.naturalWidth) show();
+    onLoad(refresh);
+  })();
+
   // --- Back to top ---
   (function backToTop() {
     const button = qs('#backToTop');
