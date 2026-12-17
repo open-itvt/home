@@ -80,6 +80,25 @@ Obecni partnerzy:
 - iTVT nie rości sobie praw własności do zewnętrznych materiałów licencjonowanych lub dostarczonych przez partnerów
 - Wszelkie prawa do oryginalnych materiałów pozostają przy ich autorach
 
+## Redesign (grudzień 2026)
+
+### Przejrzystszy i czytelniejszy układ
+- Spokojniejsza, mniej nasycona paleta; ciemniejsze gradienty i karty, cieńsze przyciski
+- Ikony SVG (jeden sprite) zamiast emoji; kolorowe ikony tematyczne, białe w listach funkcji
+- Biały wektorowy logotyp iTVT w nagłówku (skaluje się bez utraty ostrości)
+- Menu z ikonami i delikatnymi separatorami na desktopie, wysuwany panel na telefonie
+- Nowa sekcja Aplikacje (Windows, Linux, macOS, Android, Android TV) z linkiem do vod.itvt.xyz/apps
+- Karta iVOD z miniaturą playera, partnerzy powiązani z kanałami YouTube
+- Odświeżony baner prywatności (Rozumiem / Szczegóły, zamknięcie X)
+
+### Optymalizacja wydajności
+- Animowane wyłącznie transform i opacity; brak backdrop-filter i animacji box-shadow/filter
+- Nieskończone animacje wstrzymywane poza widocznym obszarem (IntersectionObserver)
+- Scroll spy i reveal oparte na IntersectionObserver, bez pomiarów układu w każdej klatce
+- Mniej gwiazd na urządzeniach mobilnych, wsparcie prefers-reduced-motion
+- Jeden plik CSS i JS z czytelnych źródeł (src/) minifikowanych skryptem scripts/build.mjs
+- Usunięte duplikaty (alternative.html, min2/, nieużywane app.css/app.js)
+
 ## Technical
 
 ### Stack & Performance
