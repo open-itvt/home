@@ -138,7 +138,6 @@ Obecni partnerzy:
 - CSS: min/app.min.css (20KB, minified)
 - JS: min/app.min.js (5.9KB, minified)
 - Team section modal (coming soon) built in
-- External script: https://scripts.itvt.xyz/user/
 
 ### Info Banner
 - Shown after preloader with 800ms delay
@@ -162,9 +161,13 @@ Obecni partnerzy:
 ### iTVT Desktop App
 - Tauri + Vue 3, live TV via GStreamer HLS→MJPEG
 - VOD via Odysee/LBRY API, EPG, user profiles
+- Github (Source Code): https://github.com/open-itvt/desktop-app
+- Latest app version: https://github.com/open-itvt/desktop-app/releases/latest
 
 ### iTVT Mobile/TV App
 - Android native + Android TV client
+- Github (Source Code): https://github.com/open-itvt/mobile-app
+- Latest app version: https://github.com/open-itvt/mobile-app/releases/latest
 
 ### iTVT VOD
 - Web-based VOD platform: https://vod.itvt.xyz
